@@ -56,5 +56,13 @@ Best starting point: `episodes/004-presents/` (living presents, snowy houses wit
   - "Huss huss huss": heavy effort breathing while grinding or locking in as everyone else has fun; it spread from an "In this town" video, so do not retell that one.
   - "Ahhh, almost, almost": a painful near miss, said again and again as it keeps failing.
   - Also around: aura points gained and lost, 6-7.
-- Starter ideas (not used yet): everyone in town must go "huss huss huss" to make anything work, even a toaster;
-  a town where everything misses by one inch and all people can say is "ahhh, almost, almost".
+- Used: "everyone must go huss huss huss" (episode 6). Starter idea not used yet: a town where everything misses by one inch and all people can say is "ahhh, almost, almost".
+
+## Characters: random Roblox-looking avatars (owner's request, 2026-12-23)
+- Everyone in every new video is an `Avatar` from `kit/r3/avatars.js`, never the old hand-made `Char` cast. `new Avatar(scene, seed)` gives a random
+  blocky player (flat printed face, printed shirt, silly hat, odd skin colour); pass options to fix parts, as in `episodes/006-huss/main.js` (HERO, STR, ...).
+- Use a NEW hero and new seeds every episode, so the cast always changes. Mix colours, hats and faces; put crowds of them in the town.
+- Our own designs only: no real player's avatar, no Roblox logo, no copied catalogue items.
+- `kit/r3/props.js` has the toaster, hamster, chicken (wears any hat), traffic light, toilet, `room()` and `kitchen()`.
+- Best starting point now: `episodes/006-huss/` (fast meme comedy, `huss()` breathing move, big meme captions, crowd shots, drop music in `sound.py`).
+- Reset every scaled or recoloured thing at the start of each shot: four workers render different seconds, so nothing may depend on earlier frames.
