@@ -1,3 +1,15 @@
+# READ FIRST: new direction (owner, 2026-12-23) - this overrides everything below that disagrees
+The owner scrapped the old style ("bland and generic") and gave a reference: a hugely imaginative "In this town" adventure (a whole city on a giant sea animal).
+- STATUS: a sample of the new style is waiting for the owner's yes. Until it is approved, the daily run must NOT make or schedule a new old-style video: skip the day and say so in one line.
+- **Idea:** one enormous, never-seen world with its own logic, built from a movie or anime idea with a big twist (giant walls, monsters, tournaments, heists, time loops,
+  space...). Never a small household joke. Never retell the reference or any real film/anime, and use none of their characters, names or designs.
+- **Story, 85-110 s:** impossible place -> how daily life works there -> hero and funny pet -> one problem -> clues planted as throwaway jokes -> hero does what nobody
+  ever did -> a NEW place -> reveal that explains every clue -> warm ending -> last line that opens it again. Deadpan, short, concrete lines.
+- **A completely new world, scenery and palette every episode**, with at least 3 different places. Giant scale, wide moving cameras, new shot every 1.5-2.5 s.
+- **Meme cameos in SOME videos:** one or two quick references to any big, kid-safe meme of the last year or older, dropped in for a second as a reaction
+  (not only "huss"). Never the subject of the video; recreate the gesture or phrase, never use the clip, sound or a copied character.
+- **Look:** `work/ep7` -> `episodes/007-wall/`: world.js (baked instanced town, detailed faces, day/night, giant), main.js (glow and colour grade, one yellow word at a time).
+
 # Daily "In this town" Short
 
 Owner's choices: a new Short every day at 17:00 America/New_York, posted without asking first, **made for kids = yes**,
