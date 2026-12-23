@@ -30,7 +30,7 @@ faceless channel. Metricool brand 9180993 (YouTube). Each run makes the video fo
 
 If a check fails and cannot be fixed, skip the day and say why. Never post a broken video. Never put the owner's name or email in public text.
 
-Best starting point: `episodes/003-power-levels/` (street cast, floating numbers, pigeon, Brick, gym teacher, babies) or `episodes/002-snowmen/`
+Best starting point: `episodes/004-presents/` (living presents, snowy houses with doors, Christmas living room, day/dusk/night moods), `episodes/003-power-levels/` (street cast, floating numbers, pigeon, Brick, gym teacher, babies) or `episodes/002-snowmen/`
 (snowmen, snowy street, classroom, pizza shop). Both find times by caption text with `at('...')`, also in `sound.py`.
 
 ## Setting up a fresh chat (each day starts in a new one, to save tokens)
@@ -41,3 +41,4 @@ Best starting point: `episodes/003-power-levels/` (street cast, floating numbers
 - Voice speed is 1.2x (owner's choice, set in `kit/tts11.py`). Never print the audio data or any key.
 - 9:16 framing: visible width = 0.65 x distance at fov 60. Sprites and signs need that much room.
 - `git push origin main` needs push access to vtraxshyt-max/in-this-town-videos (attach it with add_repo, access push).
+- Keep the last word free of sound effects, and hold the final gag about 1.5 s after it. Faces must sit above the caption line (0.715 of the height).
