@@ -4,4 +4,4 @@
 | 002 | 2026-12-24 17:00 ET | In This Town, Every Snowman Gets a Job | Never give a snowman a hot job | The boss in the coat and scarf is a snowman too |
 | 003 | 2026-12-23 (extra, posted at once) | In This Town, Everyone Has a Power Level | Never fight a number bigger than yours | The pigeon "5" is really 5,000,000,000: a tree hid the rest |
 | 004 | 2026-12-25 17:00 ET | In This Town, Presents Choose Their Owners | Never chase a present | The lost little box was not a present, it was a pet (then it had puppies) |
-| 005 | 2026-12-23 17:00 ET | In This Town, Your Shadow Has a Bedtime | Be home before your shadow falls asleep | The huge shadow with claws was a tiny kitten in front of a big lamp, afraid of the dark |
+| 005 | 2026-12-23 (posted about 15:06 ET at owner's request) | In This Town, Your Shadow Has a Bedtime | Be home before your shadow falls asleep | The huge shadow with claws was a tiny kitten in front of a big lamp, afraid of the dark |
