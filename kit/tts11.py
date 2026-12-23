@@ -14,13 +14,13 @@ if not os.path.exists('tts.json') or json.load(open('tts.json')).get('text')!=te
     if 'audio_base64' not in d: sys.exit(str(d)[:600])
     d['text']=text;json.dump(d,open('tts.json','w'))
 d=json.load(open('tts.json'));open('v.mp3','wb').write(base64.b64decode(d['audio_base64']))
-subprocess.run('ffmpeg -v error -y -i v.mp3 -af atempo=1.07 -ar 48000 -ac 1 voice.wav',shell=True,check=True)
+subprocess.run('ffmpeg -v error -y -i v.mp3 -af atempo=1.2 -ar 48000 -ac 1 voice.wav',shell=True,check=True)
 a=d['alignment'];cs=a['characters'];assert ''.join(cs)==text,'alignment text differs'
 i=0;out=[]
 for col,ws in ch:
     o=[]
     for w in ws:
-        o.append([w,round(a['character_start_times_seconds'][i]/1.07,2),round(a['character_end_times_seconds'][i+len(w)-1]/1.07,2)]);i+=len(w)+1
+        o.append([w,round(a['character_start_times_seconds'][i]/1.2,2),round(a['character_end_times_seconds'][i+len(w)-1]/1.2,2)]);i+=len(w)+1
     out.append(dict(c=col,w=o))
 dur=float(subprocess.run('ffprobe -v error -show_entries format=duration -of csv=p=0 voice.wav',shell=True,capture_output=True,text=True).stdout)
 json.dump(dict(cuts=[],ch=out,end=dur),open('timing.json','w'))
