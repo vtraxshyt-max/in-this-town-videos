@@ -11,8 +11,10 @@ faceless channel. Metricool brand 9180993 (YouTube). Each run makes the video fo
    Use the theme, never someone else's script, characters, song, logo or footage. Read `episodes/log.md`; do not repeat a rule, twist or set-up.
 4. Story, 45-75 s: "In this town, ..." one absurd rule, a hero, planted details, escalation, a twist that pays off a planted detail.
    Kid-friendly: no brand names, real people, dating, violence beyond slapstick, scares, swearing, or requests to comment or subscribe.
-5. Voice: `lines.json` -> `WORK=work work/venv/bin/python tts.py` (narrator `adam`; other voices for characters). Transcribe with the method
-   in `kit/asr.py`, compare with the script, and build `timing.json` in the format of `kit/r3/timing.json` (`cuts` = []).
+5. Voice: ONLY the owner's ElevenLabs voice "Adam - Distinct, Deep and Engaging" (model eleven_v4), for every line. No other voice, ever.
+   Use api.elevenlabs.io (the key is added by the network proxy). If the key, voice or credits are missing, skip the day and tell the owner:
+   do not fall back to `tts.py`. Send story text only, never stage directions. Transcribe with the method in `kit/asr.py`, compare with the
+   script, and build `timing.json` in the format of `kit/r3/timing.json` (`cuts` = []).
 6. Picture: copy `kit/r3` to `work/ep`, reuse `lib.js` (cast, props) and `sets.js` (street, church, restaurant, outside), add what the story
    needs, write new shots in `main.js`. New story means new gags, looks and at least one new set or big prop. Every cut and gag lands on its word.
 7. Check: `node render.cjs <out> 405 shots`, look at every still, and frame strips of fast action. Fix cropped heads, cameras inside things,
