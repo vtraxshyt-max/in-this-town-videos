@@ -1,6 +1,6 @@
 # READ FIRST: new direction (owner, 2026-12-23) - this overrides everything below that disagrees
 The owner scrapped the old style ("bland and generic") and gave a reference: a hugely imaginative "In this town" adventure (a whole city on a giant sea animal).
-- STATUS: a sample of the new style is waiting for the owner's yes. Until it is approved, the daily run must NOT make or schedule a new old-style video: skip the day and say so in one line.
+- STATUS: APPROVED by the owner on 2026-12-23 after a sample. Every daily video uses this style. The old snowman and HUSS posts were cancelled at the owner's request (drafts): never schedule them again.
 - **Idea:** one enormous, never-seen world with its own logic, built from a movie or anime idea with a big twist (giant walls, monsters, tournaments, heists, time loops,
   space...). Never a small household joke. Never retell the reference or any real film/anime, and use none of their characters, names or designs.
 - **Story, 85-110 s:** impossible place -> how daily life works there -> hero and funny pet -> one problem -> clues planted as throwaway jokes -> hero does what nobody
@@ -9,6 +9,9 @@ The owner scrapped the old style ("bland and generic") and gave a reference: a h
 - **Meme cameos in SOME videos:** one or two quick references to any big, kid-safe meme of the last year or older, dropped in for a second as a reaction
   (not only "huss"). Never the subject of the video; recreate the gesture or phrase, never use the clip, sound or a copied character.
   The owner asked for original meme audio (2026-12-23): use a real recording only when its licence clearly allows it (public domain, CC0, or one the owner has rights to; note the source in log.md). Otherwise make a sound-alike effect ourselves. Never rip audio from TikTok or YouTube.
+- **How to build one:** copy `episodes/007-wall/` as the starting point (main.js = opening + post effects, story.js = shots, world.js = town/people, room.js = second place, sound.py).
+  Write a NEW world; do not reuse the town. `work/stills.sh` renders two stills of every shot with 4 workers; look at all of them, fix, then render.
+  Common faults: held objects hiding faces, runners crossing the camera, things lifted before the hand grabs them, loud effects over words (check with ASR).
 - **Look:** `work/ep7` -> `episodes/007-wall/`: world.js (baked instanced town, detailed faces, day/night, giant), main.js (glow and colour grade, one yellow word at a time).
 
 # Daily "In this town" Short

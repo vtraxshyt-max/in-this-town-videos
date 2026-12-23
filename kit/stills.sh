@@ -1,0 +1,2 @@
+cd /home/user/in-this-town-videos/work; rm -rf st; mkdir st; cd ep7; for i in 0 1 2 3; do timeout 115 node render.cjs ../st 405 ${1:-shots} $i 4 & done; wait; cd ../st; [ -n "$1" ] && { montage -label '%t' t*.jpg -tile 8x -geometry 280x498+2+2 a.png; exit; }
+L=($(ls s0[7-9]*.jpg s[1-5]*.jpg)); echo ${#L[@]}; n=0; for k in a b c d; do montage -label '%t' ${L[@]:$n:24} -tile 8x -geometry 280x498+2+2 $k.png & n=$((n+24)); done; wait
