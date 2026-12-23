@@ -5,9 +5,10 @@ faceless channel. Metricool brand 9180993 (YouTube). Each run makes the video fo
 
 ## Steps
 1. If this folder is missing, clone it again. `git pull`, then `bash setup.sh` (about 1 minute).
-2. `getScheduledPosts` for the next 3 days. If tomorrow's 17:00 slot already has a post, stop: never double-post.
+2. `getScheduledPosts` for the next 3 days (drafts do not count). Fill the first free 17:00 slot; if the next two are both taken, stop. Check again
+   right before scheduling, because another chat may have filled it: never double-post.
    Also check that the previous post went out; tell the owner if it failed.
-3. Idea: search the web for what is trending with kids and families now (seasons, school, games, food, animals, funny formats).
+3. **Funny first, built on a trending meme (owner's request, 2026-12-23): follow "Memes and comedy" below.** Idea: search the web for what is trending with kids and families now (seasons, school, games, food, animals, funny formats).
    Use the theme, never someone else's script, characters, song, logo or footage. Read `episodes/log.md`; do not repeat a rule, twist or set-up.
 4. Story, 45-75 s: "In this town, ..." one absurd rule, a hero, planted details, escalation, a twist that pays off a planted detail.
    Kid-friendly: no brand names, real people, dating, violence beyond slapstick, scares, swearing, or requests to comment or subscribe.
@@ -42,3 +43,18 @@ Best starting point: `episodes/004-presents/` (living presents, snowy houses wit
 - 9:16 framing: visible width = 0.65 x distance at fov 60. Sprites and signs need that much room.
 - `git push origin main` needs push access to vtraxshyt-max/in-this-town-videos (attach it with add_repo, access push).
 - Keep the last word free of sound effects, and hold the final gag about 1.5 s after it. Faces must sit above the caption line (0.715 of the height).
+
+## Memes and comedy (every new video)
+- Each run, search for the memes trending THIS week and build the story on one main meme; a second may be a quick gag. Skip memes that have died.
+- The meme is part of the plot, not a sticker: heard or seen in the first 3 seconds, repeated about three times with each one bigger,
+  and used again in the twist or last line.
+- Aim for a joke every 5 seconds or so: deadpan narration, silly faces, slapstick, overreactions, absurd escalation. Funny beats cute or touching.
+- Put the meme phrase in the title when it fits, and one meme hashtag.
+- Use the phrase, rhythm and situation, performed fresh by Adam and our own characters. Never the original audio clip, footage, song, script,
+  a real person's name or likeness, or someone else's character. Skip memes that are sexual, violent, hateful or about drugs: the channel is made for kids.
+- Known now (December 2026, check they are still alive):
+  - "Huss huss huss": heavy effort breathing while grinding or locking in as everyone else has fun; it spread from an "In this town" video, so do not retell that one.
+  - "Ahhh, almost, almost": a painful near miss, said again and again as it keeps failing.
+  - Also around: aura points gained and lost, 6-7.
+- Starter ideas (not used yet): everyone in town must go "huss huss huss" to make anything work, even a toaster;
+  a town where everything misses by one inch and all people can say is "ahhh, almost, almost".
