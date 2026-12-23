@@ -8,6 +8,7 @@ The owner scrapped the old style ("bland and generic") and gave a reference: a h
 - **A completely new world, scenery and palette every episode**, with at least 3 different places. Giant scale, wide moving cameras, new shot every 1.5-2.5 s.
 - **Meme cameos in SOME videos:** one or two quick references to any big, kid-safe meme of the last year or older, dropped in for a second as a reaction
   (not only "huss"). Never the subject of the video; recreate the gesture or phrase, never use the clip, sound or a copied character.
+  The owner asked for original meme audio (2026-12-23): use a real recording only when its licence clearly allows it (public domain, CC0, or one the owner has rights to; note the source in log.md). Otherwise make a sound-alike effect ourselves. Never rip audio from TikTok or YouTube.
 - **Look:** `work/ep7` -> `episodes/007-wall/`: world.js (baked instanced town, detailed faces, day/night, giant), main.js (glow and colour grade, one yellow word at a time).
 
 # Daily "In this town" Short
