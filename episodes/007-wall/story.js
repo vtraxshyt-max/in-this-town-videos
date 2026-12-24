@@ -9,7 +9,7 @@ export function story(X){const {S,C,mix,at,wat,bg,on,milo,kev,ppl,gary,hands,cam
  const mayor=new Kid(S,72,{skin:'#d99a6c',hair:'none',hat:'tophat',hatC:'#e8442e',iris:'#5a3010',hairC:'#3a2115',print:'suit',shirt:'#26365f',b:'#e8442e',pants:'#26365f'});
  const doc=new Kid(S,73,{skin:'#8a5534',hair:'swoop',hairC:'#1b1310',iris:'#3a8a4a',print:'plain',shirt:'#f7fafc',b:'#3fa7ff',pants:'#3fa7ff'});
  const team=[0,1,2,3].map(i=>new Kid(S,80+i,{skin:['#f1c49b','#5f3a22','#ffd9b8','#d99a6c'][i],hair:'none',hat:['pan','box','cone','bucket'][i],hatC:'#9aa6b8',hairC:'#3a2115',iris:'#5a3010',print:['stripes','jersey','overalls','plain'][i],shirt:['#e8442e','#ffd23e','#35b35a','#ff8a3a'][i],pants:'#26365f'}));
- const big=new Kid(S,90,{skin:'#c98a5c',hair:'pony',hairC:'#4a2a7a',iris:'#8a5ad0',print:'star',shirt:'#ff66b0',b:'#fff',pants:'#26365f',scale:900});
+ const big=new Kid(S,90,{skin:'#c98a5c',hair:'pony',hairC:'#4a2a7a',iris:'#8a5ad0',print:'star',shirt:'#ff66b0',b:'#fff',pants:'#26365f',scale:1100});
  const cast=[gran,mayor,doc,...team,big];cast.forEach(c=>H(c.root));sweater(milo,'#e8442e','#ffffff');sweater(mayor,'#35b35a','#ffe9a0');sweater(gran,'#2fa8c8','#fff');hensweater(kev,'#3fa7ff','#ffffff');for(const i of[0,3,5])sweater(ppl[i],['#a05be0','','','#ff8a3a','','#2aa7a0'][i],'#fff');
  const wool=[milo,mayor,gran,kev,ppl[0],ppl[3],ppl[5]];
  const sh=shades(kev.hd),fk=fork(milo.arm[1],.62);const fkDown=()=>{fk.position.set(0,-1.25,.75);fk.rotation.x=1.57};fkDown();
@@ -77,7 +77,7 @@ export function story(X){const {S,C,mix,at,wat,bg,on,milo,kev,ppl,gary,hands,cam
  sc('while Gary was',(t,q)=>{room(t,1);TW.visible=false;G(t,-300,360);gary.head.rotation.x=.25;gary.look({ly:.5,lx:-.2,mouth:'flat',brow:-.5});gary.arms([-1.2,.3,0],[-1.2+.12*Math.sin(t*9),-.3,0]);show(cot,360,0,-140,0,1.5);C(mix([320,64,60],[334,66,24],ss(0,2.2,q)),[358,66,-200],74,250)},-.87);
  const win=(t)=>{room(t,2);S.stars.visible=true;S.night2();on(milo,-270,615,0,65.5).idle(t);milo.sw(true)};
  sc('I looked out',(t,q)=>{win(t);milo.arms([0,0,.1],[0,0,.1]);C(mix([-262,120,470],[-268,82,560],ss(0,1.5,q)),mix([-240,190,645],[-270,98,645],ss(0,1.5,q)),70,120)});
- sc('Something was looking',(t,q)=>{win(t);const k=ss(-.1,1.15,q);big.root.visible=true;on(big,-270,3300,PI,lerp(-4300,-3000,k));big.look({ly:.55,lx:0,mouth:'smile',lid:q>1.12&&q<1.22?1:0,brow:.5});big.head.rotation.x=.1;milo.head.rotation.x=-.3;milo.arms([0,0,.25],[0,0,.25]);C(mix([-268,71,592],[-269.5,69.4,598],ss(0,1.4,q)),[-270,86,645],78,120)});
+ sc('Something was looking',(t,q)=>{win(t);const k=ss(-.1,1.15,q);big.root.visible=true;on(big,-270,4000,PI,lerp(-5500,-3780,k));big.look({ly:.55,lx:0,mouth:'smile',lid:q>1.12&&q<1.22?1:0,brow:.5});big.head.rotation.x=.1;milo.head.rotation.x=-.3;milo.arms([0,0,.25],[0,0,.25]);C(mix([-268,71,592],[-269.5,69.4,598],ss(0,1.4,q)),[-270,86,645],78,120)});
  const bx=H(box(S,3.4,2,3,'#c98a4a',2.3,1,60,.15));function box0(z){bx.visible=true;bx.position.z=z+.3}
  function on2(k,x,y,z,ry){k.at(x,y,z,ry);return k}
  return{shots:A,reset}}
