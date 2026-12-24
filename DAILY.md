@@ -2,17 +2,17 @@
 The owner scrapped the old style ("bland and generic") and gave a reference: a hugely imaginative "In this town" adventure (a whole city on a giant sea animal).
 - STATUS: APPROVED by the owner on 2026-12-23 after a sample. Every daily video uses this style. The old snowman and HUSS posts were cancelled at the owner's request (drafts): never schedule them again.
 - 2026-12-24 is covered by 010, which the owner posts by hand with their own song (009 is only a draft): do not add another for that day. The next daily slot is 2026-12-25 17:00 ET.
+- **AUDIENCE = TEENS AND UP, "made for kids" = NO (owner, 2026-12-23).** For every NEW video, from the 2026-12-25 slot on. The video itself must really be for that audience, not just the switch: anime fights, power scaling, mind games, betrayal, real stakes and losses, dry or absurd jokes, teen or adult heroes. No cute-pet or little-kid stories, no toy or nursery look, no words like "kids" or "for kids" in title, description or tags. Still clean: no swearing, gore, sexual content, drugs or real people. If a finished story is clearly aimed at children anyway, rewrite it; never just mark it "not for kids". The three videos already posted keep their setting.
 - BEST example to copy from now on: `episodes/010-kragg/` (the owner was not proud of the older avatars and found the older stories bland). fighter.js = anime fighters: cel shading, ink outlines, real hair locks, elbows and knees, poses in PO; sets.js = towns, ruins, desert, moon, flat anime auras, impact stars, smashable buildings; sound.py = battle theme. Use the `Fighter` class for every character, not `Avatar`, `Kid` or `Char`. Story: big stakes, fights, losses, a transformation, a joke every few seconds, an ending that loops. Older example: `episodes/009-not/` (school.js = world, auras, swords; main.js = shots, impact frames, speed lines; put loud hits after a punch word, not on it). Also `episodes/008-lava/` (lava.js = towers, volcano, dragons, cave; main.js = all shots; sound.py).
 - **NEVER REPEAT THE STORY SHAPE (owner, 2026-12-23: "same scripts in different fonts").** Used up, do not use again: kid + funny pet, funny grandma, useless mayor,
   "so I did something nobody had ever done", a trip to a scary place that turns out kind, "it was never a monster/rock", ending on a second creature.
   Before writing, read the last three stories in `episodes/*/story.txt` and change ALL of: narrator, kind of story, cast, structure, joke style, ending. Rotate shapes, with an anime feel:
   the strongest who hides it; a genius who wins by thinking (mind games, a plan revealed at the end); a rival tells it; tournament; heist; time loop; detective case;
   team of misfits; villain's day off; body swap; school of magic (009); survival game; ranked guild quests; someone reborn as a useless thing. Own characters only.
-- **Music must be HEARD (owner, 2026-12-23: "where is the music", "make sure i can hear it").** Older mixes had it far too quiet. Use `episodes/010-kragg/music.py` (our own dreamy indie song; change chords and melody per episode) with `mixit.py 2.3`: music 2 to 4 dB under the voice, above the effects in every window, then the speech check.
-- **Music (owner, 2026-12-23: "same music as the reference").** Do not rip the reference track. Match its feel with our own tune: soft dreamy plucks and bells, warm pad, E major, about 120 bpm, no drums, quiet under the voice. The `bed()` in `episodes/009-not/sound.py` does this. If the owner sends a music file they have the right to use, use that.
+- **Music must be HEARD, and never synthesised with numpy (owner called that "terrible music").** Make an original instrumental per episode with the ElevenLabs Music API (sections timed to the story), run the speech check on the song alone to be sure it has no vocals, and mix it 1 to 4 dB under the voice and above the effects in every window. Softer in the sad part, a short gap before the final hit. Never use "Numbers" by Temporex or any version of it in a posted video.
 - **Idea:** one enormous, never-seen world with its own logic, built from a movie or anime idea with a big twist (giant walls, monsters, tournaments, heists, time loops,
   space...). Never a small household joke. Never retell the reference or any real film/anime, and use none of their characters, names or designs.
-- **Story, 85-110 s:** impossible place -> how daily life works there -> hero and funny pet -> one problem -> clues planted as throwaway jokes -> hero does what nobody
+- **Story, 85-110 s:** impossible place -> how daily life works there -> hero (teen or adult) -> one problem -> clues planted as throwaway jokes -> hero does what nobody
   ever did -> a NEW place -> reveal that explains every clue -> warm ending -> last line that opens it again. Deadpan, short, concrete lines.
 - **A completely new world, scenery and palette every episode**, with at least 3 different places. Giant scale, wide moving cameras, new shot every 1.5-2.5 s.
 - **Meme cameos in SOME videos:** one or two quick references to any big, kid-safe meme of the last year or older, dropped in for a second as a reaction
@@ -25,7 +25,7 @@ The owner scrapped the old style ("bland and generic") and gave a reference: a h
 
 # Daily "In this town" Short
 
-Owner's choices: a new Short every day at 17:00 America/New_York, posted without asking first, **made for kids = yes**,
+Owner's choices: a new Short every day at 17:00 America/New_York, posted without asking first, **made for kids = no, aimed at teens and up (changed 2026-12-23)**,
 faceless channel. Metricool brand 9180993 (YouTube). Each run makes the video for the NEXT free 17:00 slot (normally tomorrow).
 
 ## Steps
@@ -33,10 +33,10 @@ faceless channel. Metricool brand 9180993 (YouTube). Each run makes the video fo
 2. `getScheduledPosts` for the next 3 days (drafts do not count). Fill the first free 17:00 slot; if the next two are both taken, stop. Check again
    right before scheduling, because another chat may have filled it: never double-post.
    Also check that the previous post went out; tell the owner if it failed.
-3. **Funny first, built on a trending meme (owner's request, 2026-12-23): follow "Memes and comedy" below.** Idea: search the web for what is trending with kids and families now (seasons, school, games, food, animals, funny formats).
+3. **Funny first, built on a trending meme (owner's request, 2026-12-23): follow "Memes and comedy" below.** Idea: search the web for what is trending with teens and young adults now (anime, games, memes) (seasons, school, games, food, animals, funny formats).
    Use the theme, never someone else's script, characters, song, logo or footage. Read `episodes/log.md`; do not repeat a rule, twist or set-up.
 4. Story, 45-75 s: "In this town, ..." one absurd rule, a hero, planted details, escalation, a twist that pays off a planted detail.
-   Kid-friendly: no brand names, real people, dating, violence beyond slapstick, scares, swearing, or requests to comment or subscribe.
+   Clean, for teens and up: no brand names, real people, dating, violence beyond slapstick, scares, swearing, or requests to comment or subscribe.
 5. Voice: ONLY the owner's ElevenLabs voice "Adam - Distinct, Deep and Engaging" (id bfGb7JTLUnZebZRiFYyq, eleven_v4), for every line.
    Write `story.txt` (captions split by `|`, `#m` `#g` `#b` before a chunk = speaker colour), run `python3 kit/tts11.py story.txt` in the
    episode folder: it writes `voice.wav` and `timing.json` with exact word times. The network proxy adds the API key. If the key, voice or
@@ -49,7 +49,7 @@ faceless channel. Metricool brand 9180993 (YouTube). Each run makes the video fo
 9. Render 1080 with 4 parallel workers in the background, assemble with ffmpeg (crf 21, faststart), check a sheet of the final file.
 10. Upload: put the mp4 alone in a fresh orphan commit on branch `media`, force-push ONLY that branch, and only when every earlier post already has its static.metricool.com copy (keeps the repository small;
     Metricool keeps its own copy). Use the raw.githubusercontent.com link with the commit SHA.
-11. `createScheduledPost`: youtube, type short, public, madeForKids true, category FILM_ANIMATION, title "In This Town, ..." (max 70 characters),
+11. `createScheduledPost`: youtube, type short, public, madeForKids false, category FILM_ANIMATION, title "In This Town, ..." (max 70 characters),
     short description, 3-5 hashtags. Confirm the reply shows PENDING and a static.metricool.com media link.
 12. Add a line to `episodes/log.md`, save the episode's `main.js` as `episodes/NNN-name.js`, commit to `main`, push.
 13. Send the owner the video and two or three lines: title, idea, time it goes out.
@@ -76,7 +76,7 @@ Best starting point: `episodes/004-presents/` (living presents, snowy houses wit
 - Aim for a joke every 5 seconds or so: deadpan narration, silly faces, slapstick, overreactions, absurd escalation. Funny beats cute or touching.
 - Put the meme phrase in the title when it fits, and one meme hashtag.
 - Use the phrase, rhythm and situation, performed fresh by Adam and our own characters. Never the original audio clip, footage, song, script,
-  a real person's name or likeness, or someone else's character. Skip memes that are sexual, violent, hateful or about drugs: the channel is made for kids.
+  a real person's name or likeness, or someone else's character. Skip memes that are sexual, violent, hateful or about drugs: the channel stays clean.
 - Known now (December 2026, check they are still alive):
   - "Huss huss huss": heavy effort breathing while grinding or locking in as everyone else has fun; it spread from an "In this town" video, so do not retell that one.
   - "Ahhh, almost, almost": a painful near miss, said again and again as it keeps failing.
