@@ -2,7 +2,7 @@
 The owner scrapped the old style ("bland and generic") and gave a reference: a hugely imaginative "In this town" adventure (a whole city on a giant sea animal).
 - STATUS: APPROVED by the owner on 2026-12-23 after a sample. Every daily video uses this style. The old snowman and HUSS posts were cancelled at the owner's request (drafts): never schedule them again.
 - 2026-12-24 already has its video (009, 15:00 ET at the owner's request): do not add another for that day. The next daily slot is 2026-12-25 17:00 ET.
-- BEST example to copy from now on: `episodes/009-not/` (school.js = world, auras, swords; main.js = shots, impact frames, speed lines; put loud hits after a punch word, not on it). Also `episodes/008-lava/` (lava.js = towers, volcano, dragons, cave; main.js = all shots; sound.py).
+- BEST example to copy from now on: `episodes/010-kragg/` (the owner was not proud of the older avatars and found the older stories bland). fighter.js = anime fighters: cel shading, ink outlines, real hair locks, elbows and knees, poses in PO; sets.js = towns, ruins, desert, moon, flat anime auras, impact stars, smashable buildings; sound.py = battle theme. Use the `Fighter` class for every character, not `Avatar`, `Kid` or `Char`. Story: big stakes, fights, losses, a transformation, a joke every few seconds, an ending that loops. Older example: `episodes/009-not/` (school.js = world, auras, swords; main.js = shots, impact frames, speed lines; put loud hits after a punch word, not on it). Also `episodes/008-lava/` (lava.js = towers, volcano, dragons, cave; main.js = all shots; sound.py).
 - **NEVER REPEAT THE STORY SHAPE (owner, 2026-12-23: "same scripts in different fonts").** Used up, do not use again: kid + funny pet, funny grandma, useless mayor,
   "so I did something nobody had ever done", a trip to a scary place that turns out kind, "it was never a monster/rock", ending on a second creature.
   Before writing, read the last three stories in `episodes/*/story.txt` and change ALL of: narrator, kind of story, cast, structure, joke style, ending. Rotate shapes, with an anime feel:
@@ -82,7 +82,7 @@ Best starting point: `episodes/004-presents/` (living presents, snowy houses wit
   - Also around: aura points gained and lost, 6-7.
 - Used: "everyone must go huss huss huss" (episode 6). Starter idea not used yet: a town where everything misses by one inch and all people can say is "ahhh, almost, almost".
 
-## Characters: random Roblox-looking avatars (owner's request, 2026-12-23)
+## Characters: random Roblox-looking avatars (owner's request, 2026-12-23; REPLACED by `Fighter` in episodes/010-kragg/fighter.js, see the top)
 - Everyone in every new video is an `Avatar` from `kit/r3/avatars.js`, never the old hand-made `Char` cast. `new Avatar(scene, seed)` gives a random
   blocky player (flat printed face, printed shirt, silly hat, odd skin colour); pass options to fix parts, as in `episodes/006-huss/main.js` (HERO, STR, ...).
 - Use a NEW hero and new seeds every episode, so the cast always changes. Mix colours, hats and faces; put crowds of them in the town.
