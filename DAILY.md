@@ -92,3 +92,9 @@ Best starting point: `episodes/004-presents/` (living presents, snowy houses wit
 - `kit/r3/props.js` has the toaster, hamster, chicken (wears any hat), traffic light, toilet, `room()` and `kitchen()`.
 - Best starting point now: `episodes/006-huss/` (fast meme comedy, `huss()` breathing move, big meme captions, crowd shots, drop music in `sound.py`).
 - Reset every scaled or recoloured thing at the start of each shot: four workers render different seconds, so nothing may depend on earlier frames.
+
+## Characters and episode 011 (2026-12-23)
+- The owner noticed when avatars repeat: every video needs a visibly NEW cast. Best cast kit now: `episodes/011-notebook/blok.js` (`Blok`: classic block bodies, painted clothes with folds, simple or anime faces, hats, headphones). Change hair, clothes, hats, colours and skin every time; do not reuse episode 011's cast.
+- The owner loved the scenery of 011 (`places.js`: rainy neon city, rooftop chess, plane cabin, notebook on a desk).
+- The owner added their own music to 010 and 011. Both are theirs to post: never schedule them unless asked. 011 does NOT fill the 2026-12-25 slot.
+- Used-up story shape: genius with a rule notebook and a forgotten best friend.
