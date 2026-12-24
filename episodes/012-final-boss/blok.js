@@ -1,5 +1,6 @@
 /* second-generation cast: classic Roblox block bodies, painted clothes with folds, simple faces, hats and headphones */
 import {THREE,tex,lerp,grp} from './lib.js';import {Fighter,part,rb,toon,lock,sp,cy} from './fighter.js';
+import {HAIR2} from './hair.js';
 const PI=Math.PI,rnd=i=>{const h=Math.sin(i*127.1+11.7)*43758.5453;return h-Math.floor(h)};
 const gm=(()=>{const t=new THREE.DataTexture(new Uint8Array([125,125,135,255,200,200,206,255,255,255,255,255]),3,1);t.minFilter=t.magFilter=THREE.NearestFilter;t.needsUpdate=true;return t})();
 const folds=(g,sd,n=13,k=1)=>{g.save();g.lineCap='round';g.filter='blur(8px)';for(let i=0;i<n;i++){const x=rnd(i+sd)*512,y=rnd(i+sd+40)*512,l=80+rnd(i+sd+9)*170,d=(rnd(i+sd+3)-.5)*160;g.strokeStyle=i%3?`rgba(8,4,24,${(.16+.18*rnd(i+sd))*k})`:`rgba(255,255,255,${.16*k})`;g.lineWidth=14+rnd(i+sd+6)*26;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+d,y+l*.4,x+d*.4,y+l);g.stroke()}g.restore()};
@@ -32,6 +33,7 @@ const HAT={
  bucket:(H,c)=>{part(H,cy(.68,.84,.6,24),c,0,.62,-.03);part(H,cy(.84,1.16,.28,24),c,0,.3,-.03)},
  top:(H,c,c2)=>{part(H,cy(.62,.58,1.0,24),c,0,1.12,-.03);part(H,cy(.6,.6,.2,24),c2,0,.74,-.03,.01);part(H,cy(1.0,1.0,.1,28),c,0,.62,-.03)},
  robber:(H,c)=>{part(H,new THREE.SphereGeometry(.82,24,14,0,7,0,1.6),c,0,.2,-.04);part(H,cy(.85,.85,.24,28),dk(c,1.8),0,.28,-.04)}};
+Object.assign(HR,HAIR2);
 export class Blok extends Fighter{
  constructor(p,o){super(p,{...o,hair:'none',out:'tee',collar:0,helmet:0,band:0,face:{rbx:1,...o.face}});o=this.o={...this.o,hair:o.hair||'shag',out:o.out||'hoodie'};const T=this.tilt,B=this.body,w=o.w,a=o.a>1?1.18:1,sh=['jersey','tee','heart'].includes(o.out);
   for(const c of[...T.children])if(c!==this.head&&!(this.ct||[]).includes(c))T.remove(c);if(this.ct)this.ct.forEach((g,i)=>{g.clear();part(g,rb(w*.52,1.75,1.12,.07,1.06,.98),o.top,0,-.72,.1);g.position.set((i?1:-1)*w*.26,.12,-.06)});
