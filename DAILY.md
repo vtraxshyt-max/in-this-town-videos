@@ -1,6 +1,8 @@
 # READ FIRST: new direction (owner, 2026-12-23) - this overrides everything below that disagrees
 The owner scrapped the old style ("bland and generic") and gave a reference: a hugely imaginative "In this town" adventure (a whole city on a giant sea animal).
 - STATUS: APPROVED by the owner on 2026-12-23 after a sample. Every daily video uses this style. The old snowman and HUSS posts were cancelled at the owner's request (drafts): never schedule them again.
+- 2026-12-24 already has its video (008, 15:00 ET at the owner's request): do not add another for that day. The next daily slot is 2026-12-25 17:00 ET.
+- Second example of a finished world: `episodes/008-lava/` (lava.js = towers, volcano, dragons, cave; main.js = all shots; sound.py).
 - **Idea:** one enormous, never-seen world with its own logic, built from a movie or anime idea with a big twist (giant walls, monsters, tournaments, heists, time loops,
   space...). Never a small household joke. Never retell the reference or any real film/anime, and use none of their characters, names or designs.
 - **Story, 85-110 s:** impossible place -> how daily life works there -> hero and funny pet -> one problem -> clues planted as throwaway jokes -> hero does what nobody
