@@ -1,0 +1,2 @@
+cat h.js _body.js tl.js > main.js; rm -rf st; mkdir st; for i in 0 1 2 3; do timeout 170 node render.cjs st 360 shots $i 4 > st$i.log 2>&1 & done; wait; cat st?.log
+ls st/*.jpg | wc -l; for p in 1 2 3 4; do n=$(((p-1)*28)); mkdir -p sh$p; rm -f sh$p/*; ls st | sort | tail -n +$((n+1)) | head -28 | while read f; do cp st/$f sh$p/; done; ls sh$p/*.jpg >/dev/null 2>&1 && ffmpeg -v error -y -pattern_type glob -i "sh$p/*.jpg" -vf "scale=250:-1,tile=7x4" -frames:v 1 sheet_$p.jpg; done
