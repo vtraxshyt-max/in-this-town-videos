@@ -2,7 +2,7 @@
 import {THREE,box,cyl,ball,grp,tex,plane,mat,glow} from './lib.js';import {mk,rnd,sign} from './sets.js';import {part,rb,sp,cy} from './fighter.js';
 const PI=Math.PI;
 export function town(s){const G=s.G,sk=s.sky,SK=s.SK,N=()=>new THREE.Group(),flat=c=>sk([0,c],[1,c]);
- SK.tday=[sk([0,'#2f86e8'],[.35,'#7cc6ff'],[.5,'#e4f6ff'],[1,'#dfeccf']),'#cfe8f8','#ffffff','#fff0d0',1.6,2.4,'#ffffff'];
+ SK.tday=[sk([0,'#2f86e8'],[.35,'#7cc6ff'],[.5,'#e4f6ff'],[1,'#dfeccf']),'#cfe8f8','#ffffff','#fffaf4',1.6,2.4,'#ffffff'];
  SK.tset=[sk([0,'#3a2a7a'],[.3,'#d8547a'],[.45,'#ff9a5a'],[.52,'#ffe09a'],[1,'#e8b080']),'#ffb890','#ffe0e0','#ffc890',1.5,2.4,'#ffc0b0'];
  SK.room=[flat('#5a3a28'),'#5a3a28','#fff0e0','#ffe6c0',1.6,1.9,'#fff'];SK.cls=[flat('#bfe4e0'),'#bfe4e0','#ffffff','#ffffff',1.6,1.7,'#fff'];SK.nap=[flat('#e8b0b8'),'#e8b0b8','#fff0f0','#ffe8d0',1.6,1.9,'#fff'];SK.dun=[flat('#14121c'),'#14121c','#a8a0c8','#ffe0a0',1.2,2.0,'#fff'];SK.hall=[sk([0,'#1a0634'],[.5,'#7a1a9a'],[1,'#1a0634']),'#4a1070','#f0d0ff','#ffd8ff',1.7,1.9,'#fff'];SK.blk=[flat('#0a0612'),'#0a0612','#b8a0e8','#e0d0ff',1.1,1.5,'#fff'];
  /* street */{const g=N(),W=['#f28a6a','#6ab8d8','#f4c95a','#8fc87a','#d88ac0','#f0e6d2','#7a9ae0'];cyl(g,600,600,1,'#8fce6a',0,-1,0,40);box(g,26,.3,300,'#5a6072',0,-.12,-90,0);for(const k of[-1,1]){box(g,8,.8,300,'#e8e0d2',k*17,.1,-90,.1)}for(let i=0;i<26;i++)box(g,.6,.06,5,'#fff4d0',0,.05,40-i*11,0);

@@ -1,0 +1,5 @@
+import {THREE} from './lib.js';import {Rob} from './ava.js';import {PO} from './fighter.js';
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;const S=new THREE.Scene();S.background=new THREE.Color('#78a0c8');
+S.add(new THREE.HemisphereLight('#fff','#d6d6e0',1.9));const L=new THREE.DirectionalLight('#fff',1.9);L.position.set(5,12,9);L.castShadow=true;L.shadow.mapSize.set(2048,2048);L.shadow.bias=-.0006;L.shadow.normalBias=.03;Object.assign(L.shadow.camera,{left:-5,right:5,top:8,bottom:-3});S.add(L);
+const a=new Rob(S,{ava:1});const cam=new THREE.PerspectiveCamera(24,1,.1,100);
+window.shot=(w,h,ry,look,pose,cy,dist,fov,ey)=>{R.setSize(w,h,false);a.at(0,0,ry);a.pose({ll:[0,.09],rl:[0,.09],lu:[0,0,.05],ru:[0,0,.05],le:0,re:0,...(PO[pose]||pose||{})});a.look(look);cam.aspect=w/h;cam.fov=fov;cam.position.set(0,ey,dist);cam.lookAt(0,cy,0);cam.updateProjectionMatrix();R.render(S,cam);return R.domElement.toDataURL('image/png')};window.ready=1;

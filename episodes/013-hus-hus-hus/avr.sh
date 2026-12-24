@@ -1,0 +1,1 @@
+node avb.cjs av1.json | grep -v GL; ffmpeg -v error -y -i av_ref.png -i a_front.png -filter_complex "[0]scale=560:-1[a];[1]scale=560:-1[b];[a][b]hstack" cmp1.png; ffmpeg -v error -y -i av_head.png -i a_head.png -filter_complex hstack cmp2.png;ffmpeg -v error -y -i a_q.png -i a_side.png -i a_back.png -filter_complex hstack=3,scale=1500:-1 cmp3.png

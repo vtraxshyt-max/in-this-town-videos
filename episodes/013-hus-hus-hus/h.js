@@ -1,3 +1,4 @@
+import {Rob,soften} from './ava.js';
 import {town,cannon} from './town.js';
 import {STY} from './hair.js';import {Blok,HR,TOP,HAT} from './blok.js';
 import {THREE,box,cyl,ball,grp,tex,plane,mat,glow,clamp,lerp,ss,pop} from './lib.js';
