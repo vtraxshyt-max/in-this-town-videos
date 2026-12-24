@@ -15,7 +15,7 @@ for a in [('lock',15.95,-7,1.6),('run',17.2,-9,1.1,.3),('snack',18.7,-8,.6),('gr
     if a[1]<D-.3:put(*a)
 wd=ld('snd/wind.mp3');wd=np.tile(wd,12)[:N];s=int(3.25*sr);g=np.zeros(N);g[s:]=1;fx+=wd/np.sqrt((wd**2).mean())*VR*10**(-32/20)*g*(np.arange(N)<15.2*sr)
 m=ld('snd/song.mp3');i=int(np.argmax(np.abs(m)>.02));m=np.r_[m[i:],np.zeros(N)][:N].copy();m*=np.sqrt((v**2).mean())/np.sqrt((m**2).mean())*10**(-14/20);m[-int(.6*sr):]*=np.linspace(1,0,int(.6*sr))
-z=v+fx+m;sf.write('raw.wav',np.stack([z,z],1)/max(1,np.abs(z).max()/.98),sr)
+z=v+fx;sf.write('raw.wav',np.stack([z,z],1)/max(1,np.abs(z).max()/.98),sr)
 e=subprocess.run('ffmpeg -hide_banner -i raw.wav -af ebur128 -f null - 2>&1',shell=True,capture_output=True,text=True).stdout;L=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1])
 subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af',f'volume={-14-L}dB,aresample=192000,alimiter=limit=.84:level=0:attack=3:release=60,aresample=48000','mix.wav'],check=True)
 subprocess.run('ffmpeg -v error -y -i mix.wav -ac 1 -ar 16000 ../s16.wav',shell=True,check=True);print('lufs before',L)
