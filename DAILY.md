@@ -96,6 +96,6 @@ Best starting point: `episodes/004-presents/` (living presents, snowy houses wit
 ## Characters and episode 011 (2026-12-23)
 - The owner noticed when avatars repeat: every video needs a visibly NEW cast. Best cast kit now: `episodes/011-notebook/blok.js` (`Blok`: classic block bodies, painted clothes with folds, simple or anime faces, hats, headphones). Change hair, clothes, hats, colours and skin every time; do not reuse episode 011's cast.
 - The owner loved the scenery of 011 (`places.js`: rainy neon city, rooftop chess, plane cabin, notebook on a desk).
-- 010 is the owner's to post by hand. 011 went to YouTube on 2026-12-23 at the owner's request with our original beat (`episodes/011-notebook/song.mp3`, one steady level about 16 dB under the voice). It does NOT fill the 2026-12-25 slot.
+- 010 is the owner's to post by hand. 011 is scheduled for YouTube 2026-12-24 17:00 ET at the owner's request with our original beat (`episodes/011-notebook/song.mp3`, one steady level about 16 dB under the voice). It does NOT fill the 2026-12-25 slot.
 - Hashtags (owner's wish, replaces the 3-5 rule): lots of them, about 20-25 in the description plus about 25 search tags (under 500 characters), all matching the video, never over 60.
 - Used-up story shape: genius with a rule notebook and a forgotten best friend.
