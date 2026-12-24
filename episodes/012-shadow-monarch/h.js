@@ -1,3 +1,4 @@
+import {sets2,winTex,centipede,crown} from './sets2.js';
 import {STY} from './hair.js';
 import {Blok,HR,TOP} from './blok.js';import {gateCity,army,slime,golem,bag} from './gate.js';
 import {THREE,box,cyl,ball,grp,tex,plane,mat,glow,clamp,lerp,ss,pop} from './lib.js';
