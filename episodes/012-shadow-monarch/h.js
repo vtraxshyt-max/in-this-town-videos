@@ -1,3 +1,4 @@
+import {STY} from './hair.js';
 import {Blok,HR,TOP} from './blok.js';import {gateCity,army,slime,golem,bag} from './gate.js';
 import {THREE,box,cyl,ball,grp,tex,plane,mat,glow,clamp,lerp,ss,pop} from './lib.js';
 import {Fighter,CAST,PO,mixP,cow,part,rb,toon,lock,sp,cy} from './fighter.js';import {places} from './places.js';import {sets,fxkit,voxel,sign,rnd} from './sets.js';
