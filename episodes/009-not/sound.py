@@ -12,7 +12,7 @@ def thud(t0,g=.8):add(fx,boom(.7),t0,g);add(fx,noise(.12,80,700)*env(.12,.002,22
 def grab(a,up):add(fx,sweep(700,120,.5)*env(.5,.2,2),a-.5,.12);thud(a,.7);add(fx,sweep(160,900,up)*env(up,.02,1.2),a+.05,.1);add(fx,whoosh(.6),a+.1,.2)
 def ding(t0,n=(76,83),g=.3):
     for i,x in enumerate(n):add(fx,bell(m(x),.5),t0+i*.08,g)
-def m(n):return 440*2**((n-69)/12)
+def m(n):return 440*2**((n-65)/12)
 exec(S4[S4.index("# original winter bed"):S4.index("o0=None")])
 def pad(ns,d,g=1):
     t=tt(d);x=sum(np.sin(2*np.pi*m(n)*t+.4*np.sin(2*np.pi*.7*t+n))+.35*np.sin(4*np.pi*m(n)*t) for n in ns)/len(ns);return x*np.minimum(1,t/.25)*np.minimum(1,(d-t)/.35)*g
@@ -102,25 +102,23 @@ x=W('He said, The End',-2);add(fx,boom(1.4),x,.6);add(fx,bell(m(45),1.6),x,.3)
 x=W('And Theo said');add(fx,power(1.25,55),x,.2)
 nope(nots[2],1.15);spark(nots[2]+.45,(72,76,79,84,88,91,96,100,103),.2);crowd(nots[2]+.4,1.2,.4);add(fx,hornx(.7),nots[2]+.35,.08)
 # ---- music: our own school march, a minor battle theme, silence in the white void
-def bed(t0,t1,ch,B=60/104/2,g=1,pat=(0,2,1,2,3,2,1,2),beat=0,oct=12):
+def bed(t0,t1,ch,B=.25,g=1,pat=(0,3,2,4,1,3,2,5),beat=0):
     n=0
     while t0+n*B<t1-.05:
         k=ch[(n//8)%len(ch)];p=pat[n%len(pat)];T0=t0+n*B
-        if p is not None:add(mu,pluck(m(k[p%3]+12*(p//3)+oct),.6),T0,.3*g)
-        if n%8==0:d=min(8*B,t1-T0);add(mu,pad(k,max(d,.7)),T0,.22*g);add(mu,bass(m(k[0]-24),.8),T0,.4*g)
-        if beat and n%4==0:add(mu,boom(.22),T0,.35*g)
-        if beat and n%4==2:add(mu,noise(.08,900,6000)*env(.08,.002,25),T0,.10*g)
-        if beat>1 and n%2==1:add(mu,noise(.03,5000,11000)*env(.03,.001,50),T0,.05*g)
+        if p is not None:
+            q=k[p%3]+12*(p//3)+12;add(mu,pluck(m(q),.8),T0,.26*g);add(mu,bell(m(q),.9),T0,.055*g)
+        if n%8==0:d=min(8*B+.3,t1-T0);add(mu,pad([x-12 for x in k]+[k[0]],max(d,.7)),T0,.34*g);add(mu,bass(m(k[0]-24),1.2),T0,.26*g)
+        if n%16==4:add(mu,bell(m(k[2]+24),1.4),T0,.07*g)
+        if beat and n%2==1:add(mu,noise(.05,4000,9000)*env(.05,.01,40),T0,.028*g)
         n+=1
-
-
 S_=[(60,64,67),(57,60,64),(65,69,72),(67,71,74)];F_=[(57,60,64),(53,57,60),(55,59,62),(52,56,59)]
-bed(0,W('Then, there')-.1,S_,60/128/2,1.05,beat=1)
-bed(W('Then, there'),W('Then came the')-.1,[(57,60,64),(62,65,69)],60/96/2,.75,pat=(0,None,2,None,1,None,2,None))
-bed(W('Then came the'),W('Theo looked')-.05,F_,60/146/2,1.15,beat=2)
-bed(W('And there was'),W('Omar said')-.1,S_,60/104/2,.8,pat=(0,None,2,None,1,None,2,None))
-bed(W('Omar said'),nots[1]-.35,F_,60/146/2,1.15,beat=2)
-bed(W("They're spoons"),W('So the final')-.1,S_,60/128/2,1.0,beat=1)
+bed(0,W('Then, there')-.1,S_,60/120/2,1.05,beat=1)
+bed(W('Then, there'),W('Then came the')-.1,[(57,60,64),(62,65,69)],60/120/2,.8,pat=(0,None,4,None,2,None,3,None))
+bed(W('Then came the'),W('Theo looked')-.05,F_,60/120/2,1.05,beat=1)
+bed(W('And there was'),W('Omar said')-.1,S_,60/120/2,.8,pat=(0,None,4,None,2,None,3,None))
+bed(W('Omar said'),nots[1]-.35,F_,60/120/2,1.05,beat=1)
+bed(W("They're spoons"),W('So the final')-.1,S_,60/120/2,1.05,beat=1)
 add(mu,pad((45,52,57),W('I said, Win!')-W('So the final')),W('So the final'),.9)
 add(mu,pad((57,60,64),W('Then the headmaster')-W('And I lost')),W('And I lost'),.7)
 add(mu,pad((33,45,51),W('He was just')-W('Then the headmaster')),W('Then the headmaster'),1.0)

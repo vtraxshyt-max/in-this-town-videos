@@ -8,6 +8,7 @@ The owner scrapped the old style ("bland and generic") and gave a reference: a h
   Before writing, read the last three stories in `episodes/*/story.txt` and change ALL of: narrator, kind of story, cast, structure, joke style, ending. Rotate shapes, with an anime feel:
   the strongest who hides it; a genius who wins by thinking (mind games, a plan revealed at the end); a rival tells it; tournament; heist; time loop; detective case;
   team of misfits; villain's day off; body swap; school of magic (009); survival game; ranked guild quests; someone reborn as a useless thing. Own characters only.
+- **Music (owner, 2026-12-23: "same music as the reference").** Do not rip the reference track. Match its feel with our own tune: soft dreamy plucks and bells, warm pad, E major, about 120 bpm, no drums, quiet under the voice. The `bed()` in `episodes/009-not/sound.py` does this. If the owner sends a music file they have the right to use, use that.
 - **Idea:** one enormous, never-seen world with its own logic, built from a movie or anime idea with a big twist (giant walls, monsters, tournaments, heists, time loops,
   space...). Never a small household joke. Never retell the reference or any real film/anime, and use none of their characters, names or designs.
 - **Story, 85-110 s:** impossible place -> how daily life works there -> hero and funny pet -> one problem -> clues planted as throwaway jokes -> hero does what nobody
