@@ -1,5 +1,5 @@
 import subprocess,numpy as np,soundfile as sf,json,re
-sr=48000;T=json.load(open('timing.json'));W=[w for c in T['ch'] for w in c['w']];D=69.2;N=int(D*sr)
+sr=48000;T=json.load(open('timing.json'));W=[w for c in T['ch'] for w in c['w']];D=62.6;N=int(D*sr)
 def ld(n,af='anull'):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',n,'-af',af,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout,'f4').astype('f8')
 def rm(x):
     w=int(.05*sr);c=np.cumsum(np.r_[0,x*x]);return np.sqrt((c[w:]-c[:-w]).max()/w)
@@ -22,14 +22,6 @@ for a in[('birds',0,-21,2.4,.4),('poof',.78,-9),('poof',1.05,-13),('whoosh',2.15
  ('flash',51.9,-1),('big',52.4,2,1.4,.5),('run',53.0,-14,1),('forest',54.6,-20,3.4,.5),('snack',58.5,-10,.4),('rewind',59.6,-12,.35),('bell',59.75,-13),('war',59.85,-17,1.1),('cricket',61.4,-11,1.2)]:put(*a)
 for k in range(6):put('throw',39.2+k*.18,-9)
 for k in range(3):put('slap',40.62+k*.36,-3)
-put('poof',68.05,-3);put('cricket',68.3,-9,.8)
-# original song: soft beat under the story (ducked by the voice), hook out loud at the end
-SO=62.3;b=ld('snd/bed.mp3')[:int(SO*sr)];b=b/rm(b)*VR*10**(-15/20);w=int(.12*sr);env=np.convolve(np.abs(v[:len(b)]),np.ones(w)/w,'same');b*=1-.45*np.clip(env/(VR*.35),0,1)
-for a0,a1,g in((14.0,16.9,.25),(18.98,19.8,.1),(22.8,24.2,.3),(54.6,59.7,.45),(61.2,62.3,.0)):
-    i,j=int(a0*sr),min(len(b),int(a1*sr));r=int(.12*sr);e=np.ones(max(0,j-i))*g
-    if len(e)>2*r:e[:r]=np.linspace(1,g,r);e[-r:]=np.linspace(g,1 if g else 0,r);b[i:j]*=e
-b[:2400]*=np.linspace(0,1,2400);fx[:len(b)]+=b
-h=ld('snd/hookA.mp3')[int(1.52*sr):][:int(5.75*sr)].copy();h=h/rm(h)*VR*10**(2/20);h[-4000:]*=np.linspace(1,0,4000);p=int(SO*sr);fx[p:p+len(h)]+=h
 z=v+fx;sf.write('raw.wav',np.stack([z,z],1)/max(1,np.abs(z).max()/.98),sr)
 e=subprocess.run('ffmpeg -hide_banner -i raw.wav -af ebur128 -f null - 2>&1',shell=True,capture_output=True,text=True).stdout;L=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',e)[-1])
 subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af',f'volume={-14-L}dB,aresample=192000,alimiter=limit=.84:level=0:attack=3:release=60,aresample=48000','mix.wav'],check=True);print('dur',D,'before',L)
