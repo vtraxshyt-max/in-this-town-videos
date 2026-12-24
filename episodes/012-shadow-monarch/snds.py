@@ -1,0 +1,9 @@
+import subprocess,json
+from concurrent.futures import ThreadPoolExecutor as T
+S={'portal':('huge magical portal tearing open in the sky, deep energy whoosh with crackling electricity',3),'army':('dark magical energy surge, low rumbling rise with ghostly whoosh, cinematic',3),'boom':('deep cinematic sub impact hit, short',2),'crash':('heavy monster lands on street, concrete smash with debris',2),'crash2':('car roof crushed by heavy object, metal crunch and glass',2),'bonk':('cartoon rubbery slime bounce bonk hit, single',1),'stamp':('heavy rubber stamp slam on desk, single',1),'leap':('fast anime jump whoosh, three quick swishes',1.5),'snack':('snack chip bags rustling and dropping on ground',2),'eyes':('magical eyes ignite, short sharp energy flare shing',1),'rewind':('quick tape rewind whoosh to sudden stop',1),'wind':('quiet city wind ambience with distant sirens',10)}
+def f(k):
+    p,d=S[k];return k,subprocess.run(['curl','-s','-m','100','-o',f'snd/{k}.mp3','-w','%{http_code}','-X','POST','https://api.elevenlabs.io/v1/sound-generation','-H','content-type: application/json','-d',json.dumps(dict(text=p,duration_seconds=d,prompt_influence=.5))],capture_output=True,text=True).stdout
+def m(_):return 'music',subprocess.run(['curl','-s','-m','170','-o','snd/music.mp3','-w','%{http_code}','-X','POST','https://api.elevenlabs.io/v1/music','-H','content-type: application/json','-d',json.dumps(dict(prompt='Original instrumental, no vocals. Dark heroic anime action score with modern trap drums, 140 bpm: immediate ominous low strings and choir-like synth pad, punchy 808, driving staccato strings, electric energy, steady intensity throughout.',music_length_ms=18000,force_instrumental=True))],capture_output=True,text=True).stdout
+with T(4) as e:
+    r=[e.submit(m,0)]+[e.submit(f,k) for k in S]
+    for x in r:print(x.result())
