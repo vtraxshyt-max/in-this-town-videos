@@ -1,5 +1,5 @@
 import subprocess,numpy as np,soundfile as sf,json,re
-sr=48000;T=json.load(open('timing.json'));W=[w for c in T['ch'] for w in c['w']];D=62.6;N=int(D*sr)
+sr=48000;T=json.load(open('timing.json'));W=[w for c in T['ch'] for w in c['w']];D=63.5;N=int(D*sr)
 def ld(n,af='anull'):return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',n,'-af',af,'-ac','1','-ar','48000','-f','f32le','-'],capture_output=True).stdout,'f4').astype('f8')
 def rm(x):
     w=int(.05*sr);c=np.cumsum(np.r_[0,x*x]);return np.sqrt((c[w:]-c[:-w]).max()/w)
@@ -19,7 +19,7 @@ for a in[('birds',0,-21,2.4,.4),('poof',.78,-9),('poof',1.05,-13),('whoosh',2.15
  ('shoes',22.95,-8,.25),('wind',22.9,-17,1.4,.4),('charge',24.3,-11,1.6,.3),('flash',26.02,-4),('stamp',27.55,-1),('boom',27.56,-9,.5),('siren',27.68,-11,3.6,.6),('gate',28.7,-2,1),('siren',31.3,-24,.9,.4),
  ('drone',32.12,-14,1.2),('swordup',32.3,-11,.6),('boom',34.36,-12,.6),('swish',36.25,-7,1),('bark',36.75,-14,.5),('war',37.3,-6,1.6,.3),('clash',38.1,-3,.7),('swords',38.15,-7,1.0),('swords',39.1,-15,3.9,.3),
  ('bark',42.05,-6,.9),('yelp',42.62,-6),('fall',43.5,-12,.7),('giant',44.2,-1,1.3),('growl',44.75,-13,1.1),('throw',46.5,-3),('throw',47.2,-11),('throw',47.9,-8),('sad',48.12,-8),('evil',48.52,-4,.9),('thunk',48.6,-12),('swordup',50.4,-13,.7),
- ('flash',51.9,-1),('big',52.4,2,1.4,.5),('run',53.0,-14,1),('forest',54.6,-20,3.4,.5),('snack',58.5,-10,.4),('rewind',59.6,-12,.35),('bell',59.75,-13),('war',59.85,-17,1.1),('cricket',61.4,-11,1.2)]:put(*a)
+ ('flash',51.9,-1),('big',52.4,2,1.4,.5),('run',53.0,-14,1),('forest',54.6,-20,3.4,.5),('snack',58.5,-10,.4),('rewind',59.6,-12,.35),('bell',59.75,-13),('war',59.85,-17,1.1),('cricket',61.45,-10,1.75,.3),('snack',61.75,-13,.3),('snack',62.6,-13,.3)]:put(*a)
 for k in range(6):put('throw',39.2+k*.18,-9)
 for k in range(3):put('slap',40.62+k*.36,-3)
 z=v+fx;sf.write('raw.wav',np.stack([z,z],1)/max(1,np.abs(z).max()/.98),sr)
