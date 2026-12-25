@@ -1,4 +1,7 @@
 # READ FIRST: new direction (owner, 2026-12-23) - this overrides everything below that disagrees
+
+**PAUSED BY THE OWNER (2026-12-24 evening, New York): make, render, schedule and post NOTHING until the owner says to continue. Both daily tasks were turned off; do not turn them back on yourself.**
+
 The owner scrapped the old style ("bland and generic") and gave a reference: a hugely imaginative "In this town" adventure (a whole city on a giant sea animal).
 - STATUS: APPROVED by the owner on 2026-12-23 after a sample. Every daily video uses this style. The old snowman and HUSS posts were cancelled at the owner's request (drafts): never schedule them again.
 - 010 (Kragg): the owner already posted it on their TikTok by hand on 2026-12-23. Never post it on TikTok again; on YouTube only if they say so.
